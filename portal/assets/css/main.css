@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy-950 text-gold-50 antialiased;
+    font-family: 'Noto Sans JP', 'Noto Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif JP', 'Noto Serif', serif;
+    @apply text-gold-100;
+  }
+
+  h1 {
+    @apply text-3xl md:text-5xl font-bold leading-tight;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-bold leading-tight mt-8 mb-4;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl font-semibold leading-tight mt-6 mb-3;
+  }
+
+  p {
+    @apply leading-relaxed mb-4;
+  }
+
+  a {
+    @apply text-gold-300 hover:text-gold-400 transition-colors;
+  }
+
+  .section-divider {
+    @apply border-b border-navy-800 my-8;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block px-8 py-3 bg-gold-500 text-navy-900 font-bold rounded-lg hover:bg-gold-400 transition-colors duration-300 hover:shadow-[0_0_20px_rgba(245_158_11_0_4)];
+  }
+
+  .card {
+    @apply bg-navy-900 border border-navy-700 rounded-xl p-6 hover:border-gold-500/30 transition-colors duration-300;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gold-900/20 text-gold-300 border border-gold-500/30;
+  }
+
+  .article-item {
+    @apply flex flex-col md:flex-row justify-between items-start md:items-center gap-4 p-4 bg-navy-900 border border-navy-700 rounded-lg mb-4 hover:border-gold-400/50 transition-colors;
+  }
+
+  .law-text {
+    @apply font-mono text-sm md:text-base leading-relaxed text-gold-100/90 whitespace-pre-wrap bg-navy-800 p-4 rounded-lg border border-navy-700 overflow-x-auto;
+  }
+
+  .official-seal {
+    @apply inline-block p-2 bg-gold-500/10 border border-gold-400/30 rounded-full text-gold-400 text-xs font-bold tracking-widest;
+  }
